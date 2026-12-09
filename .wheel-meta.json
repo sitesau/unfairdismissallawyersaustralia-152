@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1166,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-152",
+  "project": "unfair-dismissal-lawyers-myths-422bf025bd8d280449d265a2c255148a",
+  "parent_t1_ref": "unfairdismissallawyersaustralia-013",
+  "node_role": "buffer",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers myths",
+  "intended_url": "https://sitesau.github.io/unfairdismissallawyersaustralia-152/",
+  "tier": "T2",
+  "writeback_nonce": "d4422284c2352990",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/unfair-dismissal-lawyers-013/",
+      "anchor": "the main guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
